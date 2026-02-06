@@ -1,5 +1,9 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>AI-powered web applications, intelligent support systems (RAG + LLMs), and scalable full-stack projects using Next.js, React, FastAPI, and custom ML models.<br><br>👯 I’m looking to collaborate on<br>Open-source AI/ML projects, LLM-based agents, SaaS platforms with AI integration, and impactful products that combine engineering + intelligence.<br><br>🤝 I’m looking for help with<br>Optimizing LLM training & inference, building efficient RAG pipelines, model evaluation strategies, and production-grade AI system design.<br><br>🌱 I’m currently learning<br>Advanced Large Language Models, AI agents, cloud-native ML deployment, and performance optimization for real-world AI systems.<br><br>💬 Ask me about<br>Full-stack web development, React / Next.js, AI system architecture, RAG, LLM fine-tuning, ML pipelines, and building end-to-end AI products.<br><br>⚡ Fun fact<br>I love turning complex AI ideas into practical, real-world applications that actually solve problems
+# 💫 About Me
+🔭 Building AI-powered web apps, LLM/RAG systems & scalable full-stack projects (Next.js, FastAPI, ML).
+🤝 Open to collaborating on open-source AI/ML, LLM agents & AI SaaS products.
+🌱 Learning advanced LLMs, AI agents & cloud deployment.
+💬 Ask me about React, Next.js, RAG, LLM fine-tuning & end-to-end AI systems.
+⚡ Turning complex AI ideas into real-world products.
 
 
 ## 🌐 Socials:
