@@ -1,8 +1,12 @@
 # 💫 About Me
 🔭 Building AI-powered web apps, LLM/RAG systems & scalable full-stack projects (Next.js, FastAPI, ML).
+
 🤝 Open to collaborating on open-source AI/ML, LLM agents & AI SaaS products.
+
 🌱 Learning advanced LLMs, AI agents & cloud deployment.
+
 💬 Ask me about React, Next.js, RAG, LLM fine-tuning & end-to-end AI systems.
+
 ⚡ Turning complex AI ideas into real-world products.
 
 
